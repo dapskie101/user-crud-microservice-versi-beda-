@@ -1,0 +1,18 @@
+# Environment variables (JANGAN diupload, berisi kredensial)
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node (jaga-jaga kalau nanti ditambah)
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
